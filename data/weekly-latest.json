@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-20",
-  "generated_at": "2026-11-20T18:26:41Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T18:52:36Z",
   "sections": {
     "skills": [
       {
@@ -8,7 +8,7 @@
         "name": "open-saas",
         "full_name": "wasp-lang/open-saas",
         "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadc",
-        "stars": 16383,
+        "stars": 16536,
         "stars_weekly": 0,
         "language": "MDX",
         "html_url": "https://github.com/wasp-lang/open-saas",
@@ -20,7 +20,7 @@
         "name": "raptor",
         "full_name": "gadievron/raptor",
         "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configur",
-        "stars": 4041,
+        "stars": 4080,
         "stars_weekly": 0,
         "language": "Python",
         "html_url": "https://github.com/gadievron/raptor",
@@ -32,7 +32,7 @@
         "name": "agent-rules-books",
         "full_name": "ciembor/agent-rules-books",
         "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
-        "stars": 3322,
+        "stars": 3430,
         "stars_weekly": 0,
         "language": null,
         "html_url": "https://github.com/ciembor/agent-rules-books",
@@ -41,22 +41,10 @@
       },
       {
         "rank": 4,
-        "name": "rstack",
-        "full_name": "michaelshimeles/rstack",
-        "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, ",
-        "stars": 1531,
-        "stars_weekly": 0,
-        "language": "Python",
-        "html_url": "https://github.com/michaelshimeles/rstack",
-        "raw_skill_url": "",
-        "install_commands": []
-      },
-      {
-        "rank": 5,
         "name": "seo-skills",
         "full_name": "Illyism/seo-skills",
         "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
-        "stars": 1487,
+        "stars": 2314,
         "stars_weekly": 0,
         "language": "JavaScript",
         "html_url": "https://github.com/Illyism/seo-skills",
@@ -64,11 +52,35 @@
         "install_commands": []
       },
       {
+        "rank": 5,
+        "name": "product-engineer-skills",
+        "full_name": "Trystan-SA/product-engineer-skills",
+        "description": "Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and ",
+        "stars": 2070,
+        "stars_weekly": 0,
+        "language": "Python",
+        "html_url": "https://github.com/Trystan-SA/product-engineer-skills",
+        "raw_skill_url": "",
+        "install_commands": []
+      },
+      {
         "rank": 6,
+        "name": "rstack",
+        "full_name": "michaelshimeles/rstack",
+        "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, ",
+        "stars": 1599,
+        "stars_weekly": 0,
+        "language": "Python",
+        "html_url": "https://github.com/michaelshimeles/rstack",
+        "raw_skill_url": "",
+        "install_commands": []
+      },
+      {
+        "rank": 7,
         "name": "Claude-Code-Frontend-Design-Toolkit",
         "full_name": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
         "description": "Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks",
-        "stars": 1322,
+        "stars": 1426,
         "stars_weekly": 0,
         "language": null,
         "html_url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
@@ -76,11 +88,11 @@
         "install_commands": []
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "video-spec-builder",
         "full_name": "feicaiclub/video-spec-builder",
         "description": "video-spec-builder —— 把我想做个视频逼成一份精确到秒的分镜脚本 video-spec.md,交给 HyperFrames 渲染。一条命令装到 Claude Code / Cursor / Codex:npx skills add feicaiclub/video-spec-builder",
-        "stars": 1079,
+        "stars": 1089,
         "stars_weekly": 0,
         "language": "JavaScript",
         "html_url": "https://github.com/feicaiclub/video-spec-builder",
@@ -91,11 +103,11 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "huashu-md-html",
         "full_name": "alchaincyf/huashu-md-html",
         "description": "md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.",
-        "stars": 947,
+        "stars": 954,
         "stars_weekly": 0,
         "language": "CSS",
         "html_url": "https://github.com/alchaincyf/huashu-md-html",
@@ -107,26 +119,14 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "self-learning-skills",
         "full_name": "Kulaxyz/self-learning-skills",
         "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
-        "stars": 925,
+        "stars": 923,
         "stars_weekly": 0,
         "language": null,
         "html_url": "https://github.com/Kulaxyz/self-learning-skills",
-        "raw_skill_url": "",
-        "install_commands": []
-      },
-      {
-        "rank": 10,
-        "name": "no_ai_slop_writing_rules",
-        "full_name": "realrossmanngroup/no_ai_slop_writing_rules",
-        "description": "Claude Code reference: write in Louis Rossmann's voice, never like AI slop. Portable CLAUDE.md plus skills.",
-        "stars": 716,
-        "stars_weekly": 0,
-        "language": null,
-        "html_url": "https://github.com/realrossmanngroup/no_ai_slop_writing_rules",
         "raw_skill_url": "",
         "install_commands": []
       }
